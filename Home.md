@@ -10,5 +10,3 @@ The app implements [React](https://www.npmjs.com/package/react) for building the
 [Node](https://nodejs.org/en/) The event-driven I/O server  
 [Bootstrap](http://getbootstrap.com/) for foundational css styling
 [MongoDB](https://www.mongodb.org/) for the data storage
-##Roadmap 
-NoMoPromo is still in its' developmental stage. Although it is just getting off the ground, it has the potential to be a highly useful website for those hoping to remove the clutter from their email.
