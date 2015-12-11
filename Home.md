@@ -9,7 +9,7 @@ NoMoPromo is a web app that allows users to see promotional emails sent out by p
 
 ![](https://raw.githubusercontent.com/mgcox/nomopromo/master/images/image02.png)
 
-https://raw.githubusercontent.com/mgcox/nomopromo/master/images/image03.png
+![]( https://raw.githubusercontent.com/mgcox/nomopromo/master/images/image03.png)
 
 The front page is a register form for users to fill out in order to create a login. This will be used primarily in later versions of the website. The form will not allow you to submit if you haven't filled out all of text fields or if your passwords don't match.
 
