@@ -1,65 +1,13 @@
-`{
-  "$schema": "http://json-schema.org/draft-04/schema#",
-  "id": "",
-  "type": "object",
-  "properties": {
-    "User": {
-      "id": "/User",
-      "type": "object",
-      "properties": {
-        "firstName": {
-          "id": "/User/firstName",
-          "type": "string"
-        },
-        "lastName": {
-          "id": "/User/lastName",
-          "type": "string"
-        },
-        "password": {
-          "id": "/User/password",
-          "type": "string"
-        },
-        "email": {
-          "id": "/User/email",
-          "type": "string"
-        }
-      },
-      "required": [
-        "firstName",
-        "lastName",
-        "password",
-        "email"
-      ]
-    },
-    "emails": {
-      "id": "/emails",
-      "type": "array",
-      "items": {
-        "id": "/emails/0",
-        "type": "object",
-        "properties": {
-          "author": {
-            "id": "/emails/0/author",
-            "type": "string"
-          },
-          "id": {
-            "id": "/emails/0/id",
-            "type": "string"
-          },
-          "subject": {
-            "id": "/emails/0/subject",
-            "type": "string"
-          },
-          "html": {
-            "id": "/emails/0/html",
-            "type": "string"
-          }
-        }
-      }
-    }
-  },
-  "required": [
-    "User",
-    "emails"
-  ]
-}`
+# User
+The user schema defines everything that we need to know about the user.  It contains:
+A first name
+A last name
+An email (username)
+A password
+
+# Emails
+The email schema defines everything we store about an email.  It contains:
+A unique id
+An author/sender name
+A subject
+A html of the sent email (stored as a string)
