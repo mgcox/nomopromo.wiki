@@ -7,9 +7,9 @@ NoMoPromo is a web app that allows users to see promotional emails sent out by p
 
 ###Currently in the app is preparing for v1.0: 
 
-The front page is a register form for users to fill out in order to create a login. This will be used primarily in later versions of the website. 
+The front page is a register form for users to fill out in order to create a login. This will be used primarily in later versions of the website. The form will not allow you to submit if you haven't filled out all of text fields or if your passwords don't match.
 
-We have a Login tab that will (some day) allow you to login as a previous user.
+We have a Login tab that will (some day) allow you to login as a previous user. This form will also not allow you to submit it until you have filled out the two text fields.  Currently the Login button just reloads the page.
 
 If a user doesn't want to sign up or login they can go to the Get Started tab to see a list of brands. 
 
