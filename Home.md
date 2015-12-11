@@ -18,6 +18,9 @@ When a brand is clicked, the user is then directed to the list of recent emails 
 ***
 
 The app implements [React](https://www.npmjs.com/package/react) for building the user interface in javascript
+
 [Node](https://nodejs.org/en/) The event-driven I/O server  
+
 [Bootstrap](http://getbootstrap.com/) for foundational css styling
+
 [MongoDB](https://www.mongodb.org/) for the data storage
