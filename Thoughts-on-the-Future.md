@@ -8,3 +8,5 @@ NoMoPromo is still in its' developmental stage. Although it is just getting off 
 5. Add a userId to the emails section of our database.
 6. For each user subscribe to a different set of emails so that that user can get promotional codes that are specific to one email address.
 7. Build a feature to allow users to unsubscribe their personal emails from the retailers of their choice and instead follow the retailers promotions through the website.
+
+//add image of penguins in christmas
