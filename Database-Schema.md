@@ -6,7 +6,25 @@ The user schema defines everything that we need to know about the user.  It cont
 3. An email (username)
 4. A password
 
-//add image of user schema
+*  "User": {
+*       "id": "/User",
+*       "type": "object",
+*       "properties": {
+*         "firstName": {
+*           "id": "/User/firstName",
+*           "type": "string"
+*         },
+*         "lastName": {
+*           "id": "/User/lastName",
+*           "type": "string"
+*         },
+*         "password": {
+*           "id": "/User/password",
+*           "type": "string"
+*         },
+*         "email": {
+*           "id": "/User/email",
+*           "type": "string"
 
 ## Emails
 The email schema defines everything we store about an email.  It contains:
@@ -16,4 +34,26 @@ The email schema defines everything we store about an email.  It contains:
 3. A subject (to be displayed on a button so that the user can choose a specific email)
 4. A html of the sent email (stored as a string) (to be displayed in the webpage when the subject button is hit)
 
-//Add image of emails schema
+*  "emails": {
+*       "id": "/emails",
+*       "type": "array",
+*       "items": {
+*         "id": "/emails/0",
+*         "type": "object",
+*         "properties": {
+*           "author": {
+*             "id": "/emails/0/author",
+*             "type": "string"
+*           },
+*           "id": {
+*             "id": "/emails/0/id",
+*             "type": "string"
+*           },
+*           "subject": {
+*             "id": "/emails/0/subject",
+*             "type": "string"
+*           },
+*           "html": {
+*             "id": "/emails/0/html",
+*             "type": "string"
+*           }
