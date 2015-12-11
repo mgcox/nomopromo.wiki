@@ -15,7 +15,7 @@ If a user doesn't want to sign up or login they can go to the Get Started tab to
 
 When a brand is clicked, the user is then directed to the list of recent emails from that specific brand.
 
-
+***
 
 The app implements [React](https://www.npmjs.com/package/react) for building the user interface in javascript
 [Node](https://nodejs.org/en/) The event-driven I/O server  
